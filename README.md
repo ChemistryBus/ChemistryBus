@@ -39,10 +39,15 @@
   </tbody>
   <tbody>
     <tr>
-      <td valign="top">
+      <td width="50%" valign="top">
         <h3><a href="https://github.com/ChemistryBus/zh-nutrition-humanizer">zh-nutrition-humanizer ↗</a></h3>
         <p>中文营养写作的润色与术语校订：对齐国家营养政策、中国营养学会出版物与营养标准的口吻。</p>
         <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-6D28D9?style=flat-square"> <img alt="Style Calibration" src="https://img.shields.io/badge/Style_Calibration-15803D?style=flat-square"></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/ChemistryBus/RetinaAlchemy">RetinaAlchemy ↗</a></h3>
+        <p>非 4K 外接屏完整解锁 HiDPI（4K 屏含亮度控制），不糊、免 sudo、零残留。</p>
+        <p><img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"> <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple_Silicon-1F2937?style=flat-square&logo=apple&logoColor=white"> <img alt="HiDPI" src="https://img.shields.io/badge/HiDPI-BE185D?style=flat-square"></p>
       </td>
     </tr>
   </tbody>
@@ -77,10 +82,15 @@ Engineer in Food Science and doctoral candidate in Education (Sports Human Scien
   </tbody>
   <tbody>
     <tr>
-      <td valign="top">
+      <td width="50%" valign="top">
         <h3><a href="https://github.com/ChemistryBus/zh-nutrition-humanizer">zh-nutrition-humanizer ↗</a></h3>
         <p>Language polishing and terminology correction for Chinese nutrition writing.</p>
         <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-6D28D9?style=flat-square"> <img alt="Style Calibration" src="https://img.shields.io/badge/Style_Calibration-15803D?style=flat-square"></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/ChemistryBus/RetinaAlchemy">RetinaAlchemy ↗</a></h3>
+        <p>Native HiDPI for external displays on Apple Silicon Macs.</p>
+        <p><img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"> <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple_Silicon-1F2937?style=flat-square&logo=apple&logoColor=white"> <img alt="HiDPI" src="https://img.shields.io/badge/HiDPI-BE185D?style=flat-square"></p>
       </td>
     </tr>
   </tbody>
