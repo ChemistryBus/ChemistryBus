@@ -51,6 +51,16 @@
       </td>
     </tr>
   </tbody>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/ChemistryBus/literature-screening-workbench">literature-screening-workbench ↗</a></h3>
+        <p>系统综述的双人文献筛选工作台。离线单文件，两位复核人各在自己的电脑上独立判定，脚本算一致性与分歧；附 PRISMA 2020 全流程。</p>
+        <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-6D28D9?style=flat-square"> <img alt="PRISMA 2020" src="https://img.shields.io/badge/PRISMA_2020-1F3A5F?style=flat-square"></p>
+      </td>
+      <td width="50%" valign="top"></td>
+    </tr>
+  </tbody>
 </table>
 
 ### 联系
@@ -92,6 +102,16 @@ Engineer in Food Science and doctoral candidate in Education (Sports Human Scien
         <p>Native HiDPI for external displays on Apple Silicon Macs.</p>
         <p><img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"> <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple_Silicon-1F2937?style=flat-square&logo=apple&logoColor=white"> <img alt="HiDPI" src="https://img.shields.io/badge/HiDPI-BE185D?style=flat-square"></p>
       </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/ChemistryBus/literature-screening-workbench">literature-screening-workbench ↗</a></h3>
+        <p>An offline single-file workbench for dual-reviewer screening in systematic reviews: two reviewers judge independently on their own computers, and a script measures agreement. The PRISMA 2020 workflow is included.</p>
+        <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-6D28D9?style=flat-square"> <img alt="PRISMA 2020" src="https://img.shields.io/badge/PRISMA_2020-1F3A5F?style=flat-square"></p>
+      </td>
+      <td width="50%" valign="top"></td>
     </tr>
   </tbody>
 </table>
